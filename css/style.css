@@ -89,15 +89,37 @@ a {
 }
 
 @media (min-width: 40em) {
-  /* TODO */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.5rem;
+  }
+
+  .projects-grid .card {
+    margin-bottom: 0;
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  .site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+  .site-header nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  header, main, footer {
+    max-width: 75rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
