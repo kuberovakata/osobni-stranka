@@ -139,7 +139,27 @@ th {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg-color: #ffffff;
+    --card-bg: #ffffff;
+    --text-color: #000000;
+    --link-color: #0000cc;
+    --border-color: #000000;
+    --th-bg: #f0f0f0;
+  }
+
+  * {
+    background-image: none !important;
+  }
+
+  .card, th, td {
+    border: 0.125rem solid #000000;
+  }
+
+  a {
+    text-decoration: underline;
+    font-weight: bold;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
