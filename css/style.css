@@ -4,6 +4,7 @@
   --text-color: #1a1a1a;
   --link-color: #0056b3;
   --border-color: #cccccc;
+  --th-bg: #e9ecef;
 }
 
 * {
@@ -88,6 +89,10 @@ a {
   color: var(--link-color);
 }
 
+th {
+  background-color: var(--th-bg);
+}
+
 @media (min-width: 40em) {
   .projects-grid {
     display: grid;
@@ -124,7 +129,12 @@ a {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #e0e0e0;
+    --link-color: #66b2ff;
+    --border-color: #444444;
+    --th-bg: #2d2d2d;
   }
 }
 
