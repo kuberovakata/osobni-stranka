@@ -11,6 +11,11 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+}
+
 body {
   margin: 0;
   font-family: system-ui, -apple-system, sans-serif;
@@ -61,7 +66,24 @@ header, main, footer {
   border-radius: 0.5rem;
   padding: 1.5rem;
   margin-bottom: 1.5rem;
+
+  animation: card-in 0.45s ease-out both;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
+.card:hover {
+  transform: translateY(-0.2rem);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+}
+
+  @keyframes card-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
 
 table {
   width: 100%;
@@ -87,6 +109,7 @@ th {
 
 a {
   color: var(--link-color);
+  transition: color 0.2s ease;
 }
 
 th {
@@ -163,7 +186,22 @@ th {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .card:hover {
+    transform: none;
+    box-shadow: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
