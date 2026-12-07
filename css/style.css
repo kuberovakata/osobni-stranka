@@ -161,6 +161,10 @@ th {
 }
 
 @media (min-width: 60em) {
+  html {
+    scroll-padding-top: 8rem;
+  }
+
   .site-header {
     position: sticky;
     top: 0;
