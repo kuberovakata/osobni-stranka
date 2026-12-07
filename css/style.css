@@ -11,6 +11,7 @@
   --button-bg: #0056b3;
   --button-bg-hover: #003f80;
   --button-text: #ffffff;
+  --focus-color: #0056b3;
 }
 
 * {
@@ -49,7 +50,7 @@ body {
 }
 
 :focus-visible {
-  outline: 0.25rem solid #0056b3;
+  outline: 0.25rem solid var(--focus-color);
   outline-offset: 0.2rem;
 }
 
@@ -203,6 +204,7 @@ th {
     --button-bg: #66b2ff;
     --button-bg-hover: #b3d9ff;
     --button-text: #121212;
+    --focus-color: #66b2ff;
   }
 }
 
@@ -219,6 +221,7 @@ th {
     --button-bg: #000000;
     --button-bg-hover: #000000;
     --button-text: #ffffff;
+    --focus-color: #000000;
   }
 
   * {
@@ -258,6 +261,7 @@ th {
     --button-bg: #ffff00;
     --button-bg-hover: #ffff00;
     --button-text: #000000;
+    --focus-color: #ffff00;
   }
 
   .card, th, td {
