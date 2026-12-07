@@ -8,6 +8,9 @@
   --link-color: #0056b3;
   --border-color: #cccccc;
   --th-bg: #e9ecef;
+  --button-bg: #0056b3;
+  --button-bg-hover: #003f80;
+  --button-text: #ffffff;
 }
 
 * {
@@ -82,14 +85,15 @@ header, main, footer {
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
 }
 
-  @keyframes card-in {
-    from {
-      opacity: 0;
-    }
-    to {
-      opacity: 1;
-    }
+@keyframes card-in {
+  from {
+    opacity: 0;
   }
+  to {
+    opacity: 1;
+  }
+}
+
 
 table {
   width: 100%;
@@ -116,6 +120,27 @@ th {
 a {
   color: var(--link-color);
   transition: color 0.2s ease;
+}
+
+.button {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0.6rem 1.2rem;
+  border: 0.125rem solid var(--button-bg);
+  border-radius: 0.4rem;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-weight: bold;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.button:hover {
+  background-color: var(--button-bg-hover);
+  border-color: var(--button-bg-hover);
+  color: var(--button-text);
+  text-decoration: underline;
 }
 
 th {
@@ -175,6 +200,9 @@ th {
     --link-color: #66b2ff;
     --border-color: #444444;
     --th-bg: #2d2d2d;
+    --button-bg: #66b2ff;
+    --button-bg-hover: #b3d9ff;
+    --button-text: #121212;
   }
 }
 
@@ -188,6 +216,9 @@ th {
     --link-color: #0000cc;
     --border-color: #000000;
     --th-bg: #f0f0f0;
+    --button-bg: #000000;
+    --button-bg-hover: #000000;
+    --button-text: #ffffff;
   }
 
   * {
@@ -201,6 +232,10 @@ th {
   a {
     text-decoration: underline;
     font-weight: bold;
+  }
+
+  .button {
+    text-decoration: underline;
   }
 
   .card,.site-header {
@@ -243,5 +278,46 @@ th {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  a {
+    color: LinkText;
+  }
+
+  .card,
+  .site-header {
+    background-color: Canvas;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .card {
+    border: 0.125rem solid CanvasText;
+  }
+
+  .card:hover {
+    box-shadow: none;
+  }
+
+  .button {
+    border: 0.125rem solid ButtonText;
+    background-color: ButtonFace;
+    color: ButtonText;
+    text-decoration: underline;
+  }
+
+  .button:hover {
+    border-color: Highlight;
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  :focus-visible {
+    outline: 0.25rem solid Highlight;
+    outline-offset: 0.2rem;
+  }
+
+  .skip-link {
+    border: 0.125rem solid CanvasText;
+    background-color: Canvas;
+    color: CanvasText;
+  }
 }
