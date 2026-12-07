@@ -1,6 +1,9 @@
 :root {
   --bg-color: #f8f9fa;
   --card-bg: #ffffff;
+  --card-bg-solid: #ffffff;
+  --header-bg: rgba(248, 249, 250, 0.82);
+  --header-bg-solid: #f8f9fa;
   --text-color: #1a1a1a;
   --link-color: #0056b3;
   --border-color: #cccccc;
@@ -69,6 +72,9 @@ header, main, footer {
 
   animation: card-in 0.45s ease-out both;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  -webkit-backdrop-filter: blur(0.5rem);
+  backdrop-filter: blur(0.5rem);
 }
 
 .card:hover {
@@ -130,9 +136,17 @@ th {
 
 @media (min-width: 60em) {
   .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 0.75rem 1rem;
+    background-color: var(--header-bg);
+    -webkit-backdrop-filter: blur(0.75rem);
+    backdrop-filter: blur(0.75rem);
+    border-radius: 0.5rem;
     }
 
   .site-header nav ul {
@@ -153,7 +167,10 @@ th {
 @media (prefers-color-scheme: dark) {
   :root {
     --bg-color: #121212;
-    --card-bg: #1e1e1e;
+    --card-bg: rgba(30, 30, 30, 0.88);
+    --card-bg-solid: #1e1e1e;
+    --header-bg: rgba(18, 18, 18, 0.82);
+    --header-bg-solid: #121212;
     --text-color: #e0e0e0;
     --link-color: #66b2ff;
     --border-color: #444444;
@@ -164,7 +181,9 @@ th {
 @media (prefers-contrast: more) {
   :root {
     --bg-color: #ffffff;
-    --card-bg: #ffffff;
+    --card-bg-solid: #ffffff;
+    --header-bg: #ffffff;
+    --header-bg-solid: #ffffff;
     --text-color: #000000;
     --link-color: #0000cc;
     --border-color: #000000;
@@ -182,6 +201,11 @@ th {
   a {
     text-decoration: underline;
     font-weight: bold;
+  }
+
+  .card,.site-header {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 }
 
@@ -205,7 +229,17 @@ th {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--card-bg-solid);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .site-header {
+    background-color: var(--header-bg-solid);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
