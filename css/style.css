@@ -244,6 +244,35 @@ th {
   }
 }
 
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg-color: #000000;
+    --card-bg: #000000;
+    --card-bg-solid: #000000;
+    --header-bg: #000000;
+    --header-bg-solid: #000000;
+    --text-color: #ffffff;
+    --link-color: #ffff00;
+    --border-color: #ffffff;
+    --th-bg: #000000;
+    --button-bg: #ffff00;
+    --button-bg-hover: #ffff00;
+    --button-text: #000000;
+  }
+
+  .card, th, td {
+    border-color: #ffffff;
+  }
+
+  .button {
+    border-color: #ffff00;
+  }
+
+  :focus-visible {
+    outline-color: #ffff00;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -320,4 +349,6 @@ th {
     background-color: Canvas;
     color: CanvasText;
   }
+
+  
 }
