@@ -3,6 +3,8 @@
 Statická osobní stránka vytvořená v rámci zadání „Přístupnost – Osobní stránka“.
 Obsahuje informace o mně, přehled projektů, tabulku dovedností a kontakt.
 
+Nasazená stránka: https://kuberovakata.github.io/osobni-stranka/
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
